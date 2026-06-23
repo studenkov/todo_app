@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Testing / Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+toml-test/
+
+# IDE / Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Application Data (Локальная база данных не должна попадать в общий репозиторий)
+src/data/
